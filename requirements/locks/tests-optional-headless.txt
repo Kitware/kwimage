@@ -28,7 +28,7 @@ distinctipy==1.3.4 ; python_full_version < '4'
     # via kwimage
 exceptiongroup==1.3.1 ; python_full_version < '3.11'
     # via pytest
-filelock==3.32.4 ; python_full_version < '4'
+filelock==4.3.0 ; python_full_version < '4'
     # via torch
 fonttools==4.63.0 ; python_full_version < '4'
     # via matplotlib
