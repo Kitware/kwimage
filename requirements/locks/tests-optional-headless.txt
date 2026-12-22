@@ -230,7 +230,7 @@ scipy==1.18.1 ; python_full_version >= '3.12' and python_full_version < '4'
     # via
     #   kwimage
     #   scikit-image
-setuptools==84.0.0 ; python_full_version < '4'
+setuptools==84.1.0 ; python_full_version < '4'
     # via torch
 shapely==2.1.2 ; python_full_version < '4'
     # via kwimage
